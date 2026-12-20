@@ -17,8 +17,8 @@ If you like accessibility, try [making gallery actions usable by keyboard and to
 
 I’d love help with these browser tools. Download a project, unzip it and open `index.html` to try it.
 
-- **[QueueLab](https://github.com/Santosh0607/cpu-scheduling-lab)** simulates CPU scheduling. Help students tell their experiments apart by [including the time quantum in round-robin CSV filenames](https://github.com/Santosh0607/cpu-scheduling-lab/issues/1).
-- **[Inkpair](https://github.com/Santosh0607/palette-contrast)** checks text contrast. Help designers [paste a palette of hex colors](https://github.com/Santosh0607/palette-contrast/issues/2) and check all the combinations at once.
-- **[SizeRun](https://github.com/Santosh0607/size-run-planner)** turns garment orders into cutting sheets. Help a workroom [paste seven size quantities from a spreadsheet](https://github.com/Santosh0607/size-run-planner/issues/2) in one step.
+- **[QueueLab](https://github.com/Santosh0607/cpu-scheduling-lab)** simulates CPU scheduling. Help students navigate long timelines by keyboard or compare waiting times across policies. [QueueLab issues](https://github.com/Santosh0607/cpu-scheduling-lab/issues?q=is%3Aissue+is%3Aopen)
+- **[Inkpair](https://github.com/Santosh0607/palette-contrast)** checks text contrast. Help designers import a palette of hex colors in one step. [Inkpair issues](https://github.com/Santosh0607/palette-contrast/issues?q=is%3Aissue+is%3Aopen)
+- **[SizeRun](https://github.com/Santosh0607/size-run-planner)** turns garment orders into cutting sheets. Help a workroom paste a row of quantities from a spreadsheet into an order. [SizeRun issues](https://github.com/Santosh0607/size-run-planner/issues?q=is%3Aissue+is%3Aopen)
 
 Before starting, check the issue and open pull requests for work in progress. If you find a bug, a small example with the expected result is welcome too.
