@@ -1,24 +1,26 @@
-### Hi there 👋
+# Hi, I’m Santosh 👋
 
+I’m learning software engineering through practical open-source projects, with a growing focus on reliable systems, offline workflows, and testing. Some work is AI-assisted; I aim to document what was actually built and verified.
 
-- 🌱 I’m Learning c,c++,python,html,css,solidity
-- 📫 Sontoshregmi.com.np
+## Projects I maintain
 
+These three tools work locally in a browser after downloading their repositories:
 
-### Help build a custom T-shirt storefront
+- [QueueLab](https://github.com/Santosh0607/cpu-scheduling-lab) — compare CPU scheduling policies and waiting times using the same workload.
+- [Inkpair](https://github.com/Santosh0607/palette-contrast) — explore text contrast across a color palette, including the difference between a rounded display and a passing ratio.
+- [SizeRun](https://github.com/Santosh0607/size-run-planner) — plan size and color quantities for an order and check that the pieces add up.
 
-I maintain [WebApp-Ecommerce](https://github.com/Santosh0607/WebApp-Ecommerce), a Next.js and TypeScript project for designing shirts and shopping by size and color. First-time contributors are welcome.
+[WebApp-Ecommerce](https://github.com/Santosh0607/WebApp-Ecommerce) is a Next.js and TypeScript custom-shirt storefront with a sample catalog and demo checkout. Contributors can use the [local setup](https://github.com/Santosh0607/WebApp-Ecommerce/blob/main/CONTRIBUTING.md) without a production database.
 
-If you like accessibility, try [making gallery actions usable by keyboard and touch](https://github.com/Santosh0607/WebApp-Ecommerce/issues/12). For a browser API task, try [handling artwork upload failures](https://github.com/Santosh0607/WebApp-Ecommerce/issues/15).
+## Contributing
 
-[Find an open issue](https://github.com/Santosh0607/WebApp-Ecommerce/issues?q=is%3Aissue+is%3Aopen) · [How to contribute](https://github.com/Santosh0607/WebApp-Ecommerce/blob/main/CONTRIBUTING.md)
+Pick a real problem you can reproduce, check the current issues and pull requests, and explain what changed and how you tested it. Focused bug reports and feedback are welcome too.
 
-### Contribute to an offline JavaScript project
+- [QueueLab issues](https://github.com/Santosh0607/cpu-scheduling-lab/issues)
+- [Inkpair issues](https://github.com/Santosh0607/palette-contrast/issues)
+- [SizeRun issues](https://github.com/Santosh0607/size-run-planner/issues)
+- [WebApp-Ecommerce issues](https://github.com/Santosh0607/WebApp-Ecommerce/issues)
 
-I’d love help with these browser tools. Download a project, unzip it and open `index.html` to try it.
+## Outside my repositories
 
-- **[QueueLab](https://github.com/Santosh0607/cpu-scheduling-lab)** simulates CPU scheduling. Help students navigate long timelines by keyboard or compare waiting times across policies. [QueueLab issues](https://github.com/Santosh0607/cpu-scheduling-lab/issues?q=is%3Aissue+is%3Aopen)
-- **[Inkpair](https://github.com/Santosh0607/palette-contrast)** checks text contrast. Help designers import a palette of hex colors in one step. [Inkpair issues](https://github.com/Santosh0607/palette-contrast/issues?q=is%3Aissue+is%3Aopen)
-- **[SizeRun](https://github.com/Santosh0607/size-run-planner)** turns garment orders into cutting sheets. Help a workroom paste a row of quantities from a spreadsheet into an order. [SizeRun issues](https://github.com/Santosh0607/size-run-planner/issues?q=is%3Aissue+is%3Aopen)
-
-Before starting, check the issue and open pull requests for work in progress. If you find a bug, a small example with the expected result is welcome too.
+I submitted a [contributor directory listing](https://github.com/up-for-grabs/up-for-grabs.net/pull/6730) for WebApp-Ecommerce to Up For Grabs. Its maintainers merged the listing; the Up For Grabs project itself is not mine.
