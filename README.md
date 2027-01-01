@@ -15,4 +15,6 @@ Partition Pass and Compose Env Trace are MIT-licensed reference projects, not pr
 
 I've contributed to Up For Grabs, including fixes for [dark mode](https://github.com/up-for-grabs/up-for-grabs.net/pull/6911) and [issue activity dates](https://github.com/up-for-grabs/up-for-grabs.net/pull/6862) in the beta site, a [local testing guide update](https://github.com/up-for-grabs/up-for-grabs.net/pull/6863), and the [WebApp-Ecommerce listing](https://github.com/up-for-grabs/up-for-grabs.net/pull/6730).
 
+I also reported a geometry metadata key-order problem in GeoParquet IO. The maintainers credited that investigation in their [merged fix](https://github.com/geoparquet/geoparquet-io/pull/1552).
+
 Bug reports, feedback and small contributions are welcome. Please check the project's existing issues and PRs first and include steps to reproduce or explain how you tested your change.
